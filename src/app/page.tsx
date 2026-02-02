@@ -23,7 +23,7 @@ export default function Home() {
           className="font-normal hover:text-sky-700"
           asChild
         >
-          <Link href="https://www.juliorarick.tech" target="_blank">
+          <Link href="https://www.juliorarick.site" target="_blank">
             &copy; Developed by Júlio Rarick
           </Link>
         </Button>
