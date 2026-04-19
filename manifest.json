@@ -1,0 +1,258 @@
+{
+  "update": {
+    "version": "0.2.0",
+    "date": "2025-04-19",
+    "language": "bilingual",
+    "status": "complete"
+  },
+  "improvements": {
+    "code": {
+      "formatting_function": {
+        "file": "src/hooks/format-text.ts",
+        "enhanced": true,
+        "features": [
+          "Advanced whitespace normalization",
+          "Smart punctuation formatting",
+          "Line break normalization",
+          "Quote handling improvement",
+          "Automatic text trimming",
+          "TypeScript type safety"
+        ]
+      }
+    },
+    "documentation": {
+      "languages": ["Portuguese", "English"],
+      "files": [
+        {
+          "name": "README.md",
+          "description": "Complete application documentation",
+          "size": "8.9K"
+        },
+        {
+          "name": "SETUP.md",
+          "description": "Installation and configuration guide",
+          "size": "6.1K"
+        },
+        {
+          "name": "CONTRIBUTING.md",
+          "description": "Contribution guidelines",
+          "size": "7.2K"
+        },
+        {
+          "name": "CHANGELOG.md",
+          "description": "Version history and changes",
+          "size": "3.3K"
+        },
+        {
+          "name": "COMMIT_HELP.md",
+          "description": "Detailed commit script guide",
+          "size": "11K"
+        },
+        {
+          "name": "FAQ.md",
+          "description": "Frequently asked questions",
+          "size": "7.9K"
+        },
+        {
+          "name": "QUICKSTART.md",
+          "description": "Quick start guide",
+          "size": "6.3K"
+        },
+        {
+          "name": "UPDATE_SUMMARY.md",
+          "description": "Detailed update summary",
+          "size": "14K"
+        }
+      ]
+    },
+    "tools": {
+      "commit_script": {
+        "file": "commit.sh",
+        "type": "shell_script",
+        "executable": true,
+        "language": "bash",
+        "features": [
+          "Interactive bilingual interface",
+          "10 commit types (feat, fix, docs, style, refactor, perf, test, build, chore)",
+          "Automatic emoji formatting",
+          "File staging options",
+          "Optional automatic push",
+          "Color-coded output",
+          "Message validation"
+        ],
+        "size": "11K"
+      }
+    }
+  },
+  "files": {
+    "created": [
+      {
+        "name": "commit.sh",
+        "type": "shell_script",
+        "size": "11K",
+        "executable": true
+      },
+      {
+        "name": "README.md",
+        "type": "documentation",
+        "size": "8.9K"
+      },
+      {
+        "name": "SETUP.md",
+        "type": "documentation",
+        "size": "6.1K"
+      },
+      {
+        "name": "CONTRIBUTING.md",
+        "type": "documentation",
+        "size": "7.2K"
+      },
+      {
+        "name": "CHANGELOG.md",
+        "type": "documentation",
+        "size": "3.3K"
+      },
+      {
+        "name": "COMMIT_HELP.md",
+        "type": "documentation",
+        "size": "11K"
+      },
+      {
+        "name": "FAQ.md",
+        "type": "documentation",
+        "size": "7.9K"
+      },
+      {
+        "name": "QUICKSTART.md",
+        "type": "documentation",
+        "size": "6.3K"
+      },
+      {
+        "name": "UPDATE_SUMMARY.md",
+        "type": "documentation",
+        "size": "14K"
+      },
+      {
+        "name": "LICENSE",
+        "type": "license",
+        "size": "1.1K",
+        "license_type": "MIT"
+      },
+      {
+        "name": ".env.example",
+        "type": "configuration",
+        "size": "431B"
+      },
+      {
+        "name": "SUMMARY.txt",
+        "type": "summary",
+        "size": "computed"
+      }
+    ],
+    "modified": [
+      {
+        "name": "package.json",
+        "changes": [
+          "Version updated to 0.2.0",
+          "Added new scripts: format, type-check, clean",
+          "Added description and keywords",
+          "Added repository metadata",
+          "Added author and license info",
+          "Added engine requirements"
+        ]
+      },
+      {
+        "name": ".gitignore",
+        "changes": [
+          "Added IDE patterns (VSCode, IntelliJ)",
+          "Added cache patterns",
+          "Added temporary file patterns",
+          "Added Turbo patterns"
+        ]
+      },
+      {
+        "name": "src/hooks/format-text.ts",
+        "changes": [
+          "Enhanced with advanced normalization",
+          "Improved punctuation handling",
+          "Better line break processing",
+          "Added TypeScript typing",
+          "Better quote normalization"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "available": [
+      {
+        "command": "pnpm dev",
+        "description": "Start development server"
+      },
+      {
+        "command": "pnpm build",
+        "description": "Build for production"
+      },
+      {
+        "command": "pnpm start",
+        "description": "Start production server"
+      },
+      {
+        "command": "pnpm lint",
+        "description": "Check linting errors"
+      },
+      {
+        "command": "pnpm format",
+        "description": "Format code with Prettier"
+      },
+      {
+        "command": "pnpm type-check",
+        "description": "Check TypeScript types"
+      },
+      {
+        "command": "pnpm clean",
+        "description": "Clean Next.js cache"
+      },
+      {
+        "command": "./commit.sh",
+        "description": "Interactive commit script"
+      }
+    ]
+  },
+  "statistics": {
+    "files_created_updated": 12,
+    "documentation_lines": 1200,
+    "languages_supported": 2,
+    "commit_types": 10,
+    "documentation_coverage": "100%"
+  },
+  "next_steps": [
+    "Read QUICKSTART.md",
+    "Run pnpm dev to test",
+    "Try ./commit.sh for first commit",
+    "Review README.md",
+    "Check SETUP.md",
+    "Explore CONTRIBUTING.md"
+  ],
+  "important_links": {
+    "repository": "https://github.com/JulioRarick/report-formatter",
+    "issues": "https://github.com/JulioRarick/report-formatter/issues",
+    "documentation": {
+      "git": "https://git-scm.com/docs",
+      "nodejs": "https://nodejs.org/",
+      "pnpm": "https://pnpm.io/",
+      "nextjs": "https://nextjs.org/docs",
+      "tailwindcss": "https://tailwindcss.com/docs",
+      "typescript": "https://www.typescriptlang.org/docs"
+    }
+  },
+  "metadata": {
+    "project_name": "report-formatter",
+    "description": "Format reports for i-Educar system with ease",
+    "version": "0.2.0",
+    "license": "MIT",
+    "author": "Júlio Rarick",
+    "website": "https://www.juliorarick.site",
+    "update_date": "2025-04-19",
+    "status": "complete"
+  }
+}
